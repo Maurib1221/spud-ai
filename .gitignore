@@ -1,0 +1,22 @@
+New-Item .gitignore -ItemType File
+```
+
+Then open `.gitignore` in VS Code and paste this:
+```
+# Dependencies
+node_modules/
+
+# Environment variables (keep your API key private!)
+.env
+*.env
+
+# Build output
+dist/
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
